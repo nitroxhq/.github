@@ -27,4 +27,4 @@ an AI assistant and friend with context-awareness and emotional intelligence.
 a browser with the cutomizability of Firefox, the flow of Arc and Zen, and AI as a backseat assistant, not the entire experience.
 
 ### 🎶 Airwaves
-a lightweight music app inspired by the iPod shuffle philosophy.
+a lightweight music app inspired by the iPod shuffle philosophy. you control your music; just pick a song.
