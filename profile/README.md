@@ -10,7 +10,7 @@ more info (soon™) on
 <br>
 
 ## core software.
-names may change. the intents won't.
+*note: names may change, but the core purposes won't.*
 
 ### 💡 Tesseract
 your productivity supertool.
@@ -21,7 +21,7 @@ the home for your mind.
 a feed/rss/read-later app for consuming content intentionally
 
 ### 🤠 Niko
-an AI assistant and friend with context-awareness and emotional intelligence.  
+an AI assistant and friend with context-awareness and emotional intelligence.
 
 ### 🌐 Astrox / Photon
 a browser with the cutomizability of Firefox, the flow of Arc and Zen, and AI as a backseat assistant, not the entire experience.
