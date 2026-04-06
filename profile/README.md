@@ -5,7 +5,7 @@ at least for now, we're focusing on software, as in productivity apps, utilities
 
 <br> 
 more info (soon™) on 
-<a href="[URL](https://nitroxhq.github.io/)">our website</a>.
+<a href="[URL](https://nitroxhq.github.io/)">our website</a>. 
 
 <br>
 
